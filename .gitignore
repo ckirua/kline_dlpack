@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+# Generated benchmarks (run benchmarks/benchmark.py to recreate)
+benchmark_results.csv
+kline_benchmark.png
+
 # Distribution / packaging
 .Python
 build/

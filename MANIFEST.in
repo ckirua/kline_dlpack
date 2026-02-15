@@ -1,0 +1,5 @@
+include requirements.txt
+include LICENSE
+recursive-include src *.py *.pyx *.pxd *.pyi *.pxi 
+recursive-include src *.c *.cpp *.h *.hpp
+recursive-include include *.h *.hpp
